@@ -1,11 +1,11 @@
 
-// Funcion para iniciar sesion
+
 function iniciarSesion() {
 
     let usuario = document.getElementById("usuario").value.trim();
     let contrasena = document.getElementById("contrasena").value.trim();
 
-    // Comprobar administrador
+    
     if (usuario == "Bryan" && contrasena == "admin123") {
 
         sessionStorage.setItem("usuario", usuario);
@@ -15,7 +15,7 @@ function iniciarSesion() {
 
     }
 
-    // Comprobar usuario final
+   
     else if (usuario == "Kevin" && contrasena == "usuario123") {
 
         sessionStorage.setItem("usuario", usuario);
