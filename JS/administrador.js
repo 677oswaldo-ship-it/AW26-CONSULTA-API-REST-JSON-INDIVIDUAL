@@ -1,7 +1,7 @@
 
 let idEdicion = null;
 
-// Agregar personaje
+
 function agregarPersonaje() {
     if (rol != "administrador") return;
 
@@ -46,7 +46,7 @@ function agregarPersonaje() {
     });
 }
 
-// Editar personaje
+
 function editarPersonaje(id) {
     if (rol != "administrador") return;
 
@@ -62,7 +62,7 @@ function editarPersonaje(id) {
     document.getElementById("formularioEdicion").scrollIntoView();
 }
 
-// Guardar cambios
+
 function guardarEdicion() {
     if (rol != "administrador") return;
 
@@ -88,13 +88,13 @@ function guardarEdicion() {
     alert("Personaje modificado");
 }
 
-// Cancelar edición
+
 function cancelarEdicion() {
     idEdicion = null;
     document.getElementById("formularioEdicion").style.display = "none";
 }
 
-// Eliminar personaje
+
 function eliminarPersonaje(id) {
     if (rol != "administrador") return;
 
