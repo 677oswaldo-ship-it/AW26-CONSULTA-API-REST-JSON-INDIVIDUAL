@@ -15,7 +15,7 @@ let categorias = [
     "Villanos","Villanos","Villanos","Villanos","Villanos"
 ];
 
-// Comprobar sesión
+
 if (usuario == null || (rol != "administrador" && rol != "usuario")) {
     window.location.href = "login.html";
 } else {
@@ -28,7 +28,7 @@ if (usuario == null || (rol != "administrador" && rol != "usuario")) {
     cargarPersonajes();
 }
 
-// Consultar API
+
 function cargarPersonajes() {
     let guardados = localStorage.getItem("marvelPersonajes");
 
@@ -59,7 +59,7 @@ function cargarPersonajes() {
     }
 }
 
-// Preparar catálogo
+
 function prepararCatalogo() {
     catalogoListo = true;
     if (rol == "administrador") {
@@ -68,18 +68,18 @@ function prepararCatalogo() {
     mensaje("Selecciona una categoría y presiona Buscar.");
 }
 
-// Guardar catálogo
+
 function guardarCatalogo() {
     localStorage.setItem("marvelPersonajes", JSON.stringify(personajes));
 }
 
-// Mostrar mensajes
+
 function mensaje(texto) {
     document.getElementById("catalogo").innerHTML =
         '<p class="text-center text-light">' + texto + '</p>';
 }
 
-// Buscar categoría
+
 function buscarCategoria() {
     let categoria = document.getElementById("categoria").value;
 
@@ -90,13 +90,13 @@ function buscarCategoria() {
     }
 }
 
-// Mostrar catálogo completo
+
 function mostrarCatalogo() {
     document.getElementById("categoria").value = "Todos";
     mostrarPersonajes("Todos");
 }
 
-// Revisar información
+
 function revisarDato(dato) {
     if (dato == null || dato == "" || dato == "-") {
         return "No disponible";
@@ -104,7 +104,7 @@ function revisarDato(dato) {
     return dato;
 }
 
-// Crear tarjeta
+
 function crearTarjeta(p) {
     let botones = "";
 
@@ -141,7 +141,7 @@ function crearTarjeta(p) {
         </div>`;
 }
 
-// Mostrar personajes
+
 function mostrarPersonajes(categoria) {
     if (catalogoListo == false) return;
 
@@ -165,7 +165,7 @@ function mostrarPersonajes(categoria) {
     }
 }
 
-// Cerrar sesión
+
 function cerrarSesion() {
     sessionStorage.clear();
     window.location.href = "login.html";
