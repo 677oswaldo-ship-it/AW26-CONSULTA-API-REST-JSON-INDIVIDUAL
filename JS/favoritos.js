@@ -1,5 +1,5 @@
 
-// Obtener favoritos
+
 function obtenerFavoritos() {
     let datos = localStorage.getItem("favoritos_" + usuario);
 
@@ -10,7 +10,7 @@ function obtenerFavoritos() {
     }
 }
 
-// Agregar favorito
+
 function agregarFavorito(id) {
     if (rol != "usuario") return;
 
@@ -28,7 +28,7 @@ function agregarFavorito(id) {
     alert("Personaje agregado a favoritos");
 }
 
-// Consultar favoritos
+
 function verFavoritos() {
     if (rol != "usuario" || catalogoListo == false) return;
 
@@ -54,7 +54,7 @@ function verFavoritos() {
     }
 }
 
-// Quitar favorito
+
 function quitarFavorito(id) {
     if (rol != "usuario") return;
 
